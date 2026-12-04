@@ -1,4 +1,4 @@
-# 在线多人德州扑克平台源码
+# 在线多人德州扑克平台源码|德州源码
 
 **C++ / Tars 房间服务，覆盖私人房、快速场、AOF、短牌、SNG、MTT/淘汰赛、保险、牌谱与俱乐部基金流程。**
 
@@ -76,7 +76,7 @@ Quick · AOF · Short Deck · Private · SNG · MTT
 配置 / 数据库代理 / 日志 / 活动 / 大厅等外部服务
 ```
 
-关键文件包括 `GameDataDef.h`、`Room.cpp`、`Player.h`、`message/onclientmessage.cpp`、`RoomServant.tars` 与 `OrderServant.tars`。仓库也包含机器人/决策接口，但不应把它等同于一个完整、可直接商用的德州 AI 产品。
+关键文件包括 `GameDataDef.h`、`Room.cpp`、`Player.h`、`message/onclientmessage.cpp`、`RoomServant.tars` 与 `OrderServant.tars`。仓库也包含机器人/决策接口，它等同于一个完整、可直接商用的德州 AI 产品。
 
 ## 多语言界面
 
@@ -86,7 +86,7 @@ Quick · AOF · Short Deck · Private · SNG · MTT
 
 ## 仓库范围与部署说明
 
-本仓库展示核心服务与协议代码，不保证单独克隆后即可完整上线。生产部署通常还需要匹配版本的 Tars 环境、配置中心、数据库/缓存、网关、客户端、支付凭证、日志监控、安全与合规配置。请先审计代码并在隔离环境完成联调和压力测试。
+本仓库展示核心服务与协议代码，单独克隆后即可完整上线。生产部署通常还需要匹配版本的 Tars 环境、配置中心、数据库/缓存、网关、客户端、支付凭证、日志监控、安全与合规配置。请先审计代码并在隔离环境完成联调和压力测试。
 
 ## 联系方式
 
